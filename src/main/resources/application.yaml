@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: jwt-app
+  datasource:
+    username: root
+    url: jdbc:mysql://localhost:3306/jwt_app?createDatabaseIfNotExist=true
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      # 'date' என்பது தவறு, 'update' என்று மாற்றவும்
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        # Hibernate 6-க்கு இந்த Dialect தான் பயன்படுத்த வேண்டும்
+        dialect: org.hibernate.dialect.MySQLDialect
