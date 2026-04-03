@@ -36,7 +36,7 @@ public class SecurityConfig {
 
 		return http.csrf(csrf -> csrf.disable())
 				.authorizeHttpRequests(
-						auth -> auth.requestMatchers("/login", "/register")
+						auth -> auth.requestMatchers("/login", "/register", "/refreshToken")
 						.permitAll().anyRequest().authenticated())
 				
 				.exceptionHandling(exception -> exception
